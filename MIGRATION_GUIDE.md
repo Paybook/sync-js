@@ -20,9 +20,9 @@ En la versión anterior, la función `run` solo devolvía el contenido del campo `r
     "id_job": "5ff5a6ecc1b77b0683239142",
     "is_new": 1,
     "username": "A**********A",
-    "ws": "wss://sync.paybook.com//v1/status/5ff5a6ecc1b77b0683239142",
-    "status": "https://sync.paybook.com/v1/jobs/5ff5a6ecc1b77b0683239142/status",
-    "twofa": "https://sync.paybook.com/v1/jobs/5ff5a6ecc1b77b0683239142/twofa"
+    "ws": "wss://opendata-api.syncfy.com//v1/status/5ff5a6ecc1b77b0683239142",
+    "status": "https://opendata-api.syncfy.com/v1/jobs/5ff5a6ecc1b77b0683239142/status",
+    "twofa": "https://opendata-api.syncfy.com/v1/jobs/5ff5a6ecc1b77b0683239142/twofa"
 }
 ```
 
@@ -42,9 +42,9 @@ A partir de la versión `1.1.0`, la función `run` ahora devuelve el objeto comple
         "id_job": "5ff5a6ecc1b77b0683239142",
         "is_new": 1,
         "username": "A**********A",
-        "ws": "wss://sync.paybook.com//v1/status/5ff5a6ecc1b77b0683239142",
-        "status": "https://sync.paybook.com/v1/jobs/5ff5a6ecc1b77b0683239142/status",
-        "twofa": "https://sync.paybook.com/v1/jobs/5ff5a6ecc1b77b0683239142/twofa"
+        "ws": "wss://opendata-api.syncfy.com//v1/status/5ff5a6ecc1b77b0683239142",
+        "status": "https://opendata-api.syncfy.com/v1/jobs/5ff5a6ecc1b77b0683239142/status",
+        "twofa": "https://opendata-api.syncfy.com/v1/jobs/5ff5a6ecc1b77b0683239142/twofa"
     }
 }
 ```
