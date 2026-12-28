@@ -814,9 +814,9 @@ Devuelve:
       "id_job":"5e17c4325d4f6077171c0254",
       "is_new":1,
       "username":"t**t",
-      "ws":"wss://sync.paybook.com/v1/status/5e17c4325d4f6077171c0254",
-      "status":"https://sync.paybook.com/v1/jobs/5e17c4325d4f6077171c0254/status",
-      "twofa":"https://sync.paybook.com/v1/jobs/5e17c4325d4f6077171c0254/twofa"
+      "ws":"wss://opendata-api.syncfy.com/v1/status/5e17c4325d4f6077171c0254",
+      "status":"https://opendata-api.syncfy.com/v1/jobs/5e17c4325d4f6077171c0254/status",
+      "twofa":"https://opendata-api.syncfy.com/v1/jobs/5e17c4325d4f6077171c0254/twofa"
     }
 }
 ```
@@ -906,9 +906,9 @@ let twofaCredentials = await Sync.run(
       id_job: "5e27c17ce6fea94c7c6b4194",
       is_new: 1,
       username: "t**t",
-      ws: "wss://sync.paybook.com/v1/status/5e27c17ce6fea94c7c6b4194",
-      status: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/status",
-      twofa: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa"
+      ws: "wss://opendata-api.syncfy.com/v1/status/5e27c17ce6fea94c7c6b4194",
+      status: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/status",
+      twofa: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa"
   }
 }
 */
@@ -939,7 +939,7 @@ let status = await Sync.run(
       },
       {
           code: 410,
-          address: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
+          address: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
           twofa: [
               {
                   name: "token",
@@ -1004,7 +1004,7 @@ status = await Sync.run(
       },
       {
           code: 410,
-          address: "https://sync.paybook.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
+          address: "https://opendata-api.syncfy.com/v1/jobs/5e27c17ce6fea94c7c6b4194/twofa",
           twofa: [
               {
                   name: "token",
